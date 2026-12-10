@@ -21,84 +21,82 @@
       "name": "EJITOR FONT"
     },
     {
+      "date": "১০/১২/২০২৬",
       "id": "f_1796912296983",
-      "name": "6/12 GB EJ FUTURES",
-      "parentId": null,
-      "date": "১০/১২/২০২৬"
+      "name": "6/12 GB EJ FUTURES"
     },
     {
+      "date": "১০/১২/২০২৬",
       "id": "f_1796921083002",
-      "name": "2GB EJ FUTURES",
-      "parentId": null,
-      "date": "১০/১২/২০২৬"
+      "name": "4/2GB EJ FUTURES"
     }
   ],
   "files": [
     {
+      "date": "১০/১২/২০২৬",
+      "description": "",
+      "filePath": "files/file_1796920241997_0.zip",
+      "folderId": "f_1796921083002",
       "id": 1796920258350,
       "title": "2GB EJ FUTURES",
-      "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-06@main/files/file_1796920241997_0.zip",
-      "filePath": "files/file_1796920241997_0.zip",
-      "vault": "cloud-vault-06",
-      "folderId": "f_1796921083002",
       "type": "application/zip",
-      "date": "১০/১২/২০২৬"
+      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-06@main/files/file_1796920241997_0.zip",
+      "vault": "cloud-vault-06"
     },
     {
+      "date": "১০/১২/২০২৬",
+      "description": "",
+      "filePath": "files/file_1796912563497_4.005",
+      "folderId": "f_1796912296983",
       "id": 1796912573921,
       "title": "FUTURES 5",
-      "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-09@main/files/file_1796912563497_4.005",
-      "filePath": "files/file_1796912563497_4.005",
-      "vault": "cloud-vault-09",
-      "folderId": "f_1796912296983",
       "type": "application/octet-stream",
-      "date": "১০/১২/২০২৬"
+      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-09@main/files/file_1796912563497_4.005",
+      "vault": "cloud-vault-09"
     },
     {
+      "date": "১০/১২/২০২৬",
+      "description": "",
+      "filePath": "files/file_1796912540667_3.004",
+      "folderId": "f_1796912296983",
       "id": 1796912562689,
       "title": "FUTURES 4",
-      "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-07@main/files/file_1796912540667_3.004",
-      "filePath": "files/file_1796912540667_3.004",
-      "vault": "cloud-vault-07",
-      "folderId": "f_1796912296983",
       "type": "application/octet-stream",
-      "date": "১০/১২/২০২৬"
+      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-07@main/files/file_1796912540667_3.004",
+      "vault": "cloud-vault-07"
     },
     {
+      "date": "১০/১২/২০২৬",
+      "description": "",
+      "filePath": "files/file_1796912509293_2.003",
+      "folderId": "f_1796912296983",
       "id": 1796912539833,
       "title": "FUTURES 3",
-      "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-05@main/files/file_1796912509293_2.003",
-      "filePath": "files/file_1796912509293_2.003",
-      "vault": "cloud-vault-05",
-      "folderId": "f_1796912296983",
       "type": "application/octet-stream",
-      "date": "১০/১২/২০২৬"
+      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-05@main/files/file_1796912509293_2.003",
+      "vault": "cloud-vault-05"
     },
     {
+      "date": "১০/১২/২০২৬",
+      "description": "",
+      "filePath": "files/file_1796912479898_1.002",
+      "folderId": "f_1796912296983",
       "id": 1796912508497,
       "title": "FUTURES 2",
-      "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-03@main/files/file_1796912479898_1.002",
-      "filePath": "files/file_1796912479898_1.002",
-      "vault": "cloud-vault-03",
-      "folderId": "f_1796912296983",
       "type": "application/octet-stream",
-      "date": "১০/১২/২০২৬"
+      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-03@main/files/file_1796912479898_1.002",
+      "vault": "cloud-vault-03"
     },
     {
+      "date": "১০/১২/২০২৬",
+      "description": "",
+      "filePath": "files/file_1796912455732_0.001",
+      "folderId": "f_1796912296983",
       "id": 1796912478284,
       "title": "FUTURES 1",
-      "description": "",
-      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-01@main/files/file_1796912455732_0.001",
-      "filePath": "files/file_1796912455732_0.001",
-      "vault": "cloud-vault-01",
-      "folderId": "f_1796912296983",
       "type": "application/octet-stream",
-      "date": "১০/১২/২০২৬"
+      "url": "https://cdn.jsdelivr.net/gh/jubayerislam6766-png/cloud-vault-01@main/files/file_1796912455732_0.001",
+      "vault": "cloud-vault-01"
     },
     {
       "date": "২৩/১১/২০২৬",
